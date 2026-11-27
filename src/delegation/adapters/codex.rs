@@ -317,6 +317,7 @@ impl Worker for CodexWorker {
             serde_json::json!({
                 "config": { "features": { "memories": false, "plugins": false } },
                 "threadId": thread_id.0,
+                "excludeTurns": true,
                 "cwd": request.cwd,
                 "sandbox": to_codex_sandbox_mode(request.mode),
                 "approvalPolicy": "never",
